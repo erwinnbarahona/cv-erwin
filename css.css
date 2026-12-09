@@ -1,10 +1,9 @@
 /*FUENTES*/
 @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch&family=Frank+Ruhl+Libre:wght@300;400;600;700&display=swap');
 *{
-    font-family: "Chakra Petch";
+    font-family: "Chakra Petch", sans-serif;
     margin: 0;
     padding: 0;
-
 }
 
 a{
@@ -14,12 +13,10 @@ a{
 span.enlaces {
     color:white;
     text-decoration: none;
-
 }
 
 html{
     scroll-behavior: smooth;
-
 }
 
 .inicio{
@@ -27,7 +24,6 @@ html{
     background-size: cover;
     background-position: center center;
     color: white;
-
 }
 
 .inicio .contenido-seccion{
@@ -35,12 +31,10 @@ html{
     margin: auto;
     text-align: center;
     padding: 0 10px;
-
 }
 
 .inicio .contenido-seccion header{
     padding: 30px;
-
 }
 
 /*MENÚ LATERAL*/
@@ -53,7 +47,6 @@ html{
     text-align: left;
     z-index: 99;
     display: none;
-
 }
 
 .inicio .contenido-seccion header nav a{
@@ -62,7 +55,6 @@ html{
     text-decoration: none;
     margin-bottom: 10px;
     font-weight: bold;
-
 }
 
 .inicio .contenido-seccion header .nav-bar{
@@ -75,31 +67,27 @@ html{
     line-height: 50px;
     cursor: pointer;
     transition: .3s;
-
 }
 
 .inicio .contenido-seccion .info{
     padding-bottom: 130px;
-
 }
 
 .inicio .contenido-seccion .info h1{
     font-size: 3rem;
     letter-spacing: 5px;
-    
 }
 
 .inicio .contenido-seccion .info h2{
     font-weight: normal;
-    font-size: 20px;
-    margin-top: -10px;
+    font-size: 18px;
+    line-height: 1.5;
+    margin-top: 5px;
     letter-spacing: 2px;
-
 }
 
 .inicio .contenido-seccion .info .redes{
     margin: 20px 0;
-
 }
 
 .inicio .contenido-seccion .info .redes a{
@@ -114,7 +102,6 @@ html{
     line-height: 40px;
     margin: 0 5px;
     transition: .3s;
-
 }
 
 .inicio .contenido-seccion .info .redes a:hover{
@@ -122,7 +109,6 @@ html{
     background-color: rgb(18,112,198);
     box-shadow: 0 0 20px white;
     border: 1px solid rgb(22, 24, 26);
-
 }
 
 .inicio .contenido-seccion .foto{
@@ -146,26 +132,23 @@ html{
     padding: 120px 0 100px 0;
     text-align: center;
     color: white;
-
 }
 
 .sobremi .contenido-seccion{
     max-width: 1000px;
     margin: auto;
     padding: 0 10px ;
-
 }
 
 /*CSS EFECTO CONSOLA*/
 
 .sobremi .contenido-seccion .contenido-consola{
-    font-weight: normal;
     font-size: 50px;
     margin-top: 10px;
     letter-spacing: 2px;
     font-weight: bold;
-    
-}   
+    min-height: 1.3em;
+}
 
 .sobremi .contenido-seccion .consola-bajo{
     display:inline-block;
@@ -173,38 +156,43 @@ html{
     left:10px;
 }
 
+.sobremi .contenido-seccion .consola-bajo.hidden{
+    opacity: 0;
+}
+
 /*FIN CSS EFECTO CONSOLA*/
 
 .sobremi .contenido-seccion h3{
     text-transform: uppercase;
     font-size: 30px;
-
 }
 
 .sobremi .contenido-seccion .especial{
     color: white;
     font-weight: bold;
     margin-top: 15px;
-
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
-.sobremi .contenido-seccion .p{
-    max-width: 700px;
-    margin: auto;
-    color: black;
-
+.sobremi .contenido-seccion .descripcion-sobremi{
+    max-width: 800px;
+    margin: 15px auto 0 auto;
+    line-height: 1.6;
+    color: rgb(210,214,218);
 }
 
 .sobremi .contenido-seccion .fila{
     display: flex;
+    flex-wrap: wrap;
     margin-top: 30px;
     justify-content: space-between;
-
 }
 
 .sobremi .contenido-seccion .col{
     width: 30%;
-
+    margin-bottom: 20px;
 }
 
 .sobremi .contenido-seccion .col i{
@@ -233,7 +221,6 @@ html{
     background-attachment: fixed;
     background-position: center center;
     color: white;
-
 }
 
 .habilidades .contenido-seccion{
@@ -242,33 +229,45 @@ html{
     padding: 0 10px;
 }
 
-.habilidades .contenido-seccion h3{
-    text-transform: uppercase;
-    font-size: 30px;
-}
-
 .habilidades .contenido-seccion .fila{
     display: flex;
-    justify-content: space-between;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
     margin-top: 30px;
-
 }
 
 .habilidades .contenido-seccion .fila .col{
-    width: 40%;
+    width: calc(33.333% - 20px);
+    min-width: 240px;
     text-align: center;
-    margin: 11px;
-
+    padding: 20px 15px;
+    background-color: rgba(22,24,26,.75);
+    border: 1px solid rgb(18,112,198);
+    border-radius: 10px;
 }
 
+.habilidades .contenido-seccion .fila .col h3{
+    font-size: 18px;
+    color: rgb(18,112,198);
+    margin-bottom: 10px;
+}
+
+.habilidades .contenido-seccion .fila .col ul{
+    list-style: none;
+}
+
+.habilidades .contenido-seccion .fila .col li{
+    margin: 5px 0;
+    line-height: 1.4;
+}
 
 /*RESUMEN*/
 .resumen {
-    background-color: rgb(22, 24, 26);;
+    background-color: rgb(22, 24, 26);
     padding: 140px 0 100px 0;
     text-align: center;
     color: white;
-
 }
 
 .resumen .contenido-seccion {
@@ -280,7 +279,6 @@ html{
 .resumen .contenido-seccion h3{
     text-transform: uppercase;
     font-size: 30px;
-
 }
 
 .resumen .contenido-seccion .info{
@@ -288,12 +286,10 @@ html{
     display: flex;
     justify-content: space-between;
     margin-top: 30px;
-
 }
 
 .resumen .contenido-seccion .info .col{
     width: 45%;
-
 }
 
 .resumen .contenido-seccion .info .col .titulo{
@@ -302,42 +298,62 @@ html{
     font-weight: bold;
     border: 2px solid  rgb(18,112,198);
     padding: 10px ;
-
 }
 
 .resumen .contenido-seccion .info .col table{
     margin-top: 30px;
     border-collapse: collapse;
-
 }
 
 .resumen .contenido-seccion .info .col table .datos{
     width: 40%;
     border-bottom: 1px solid rgb(18,112,198);
-
 }
 
 .resumen .contenido-seccion .info .col table h4{
     margin-top: 10px;
-
 }
 
 .resumen .contenido-seccion .info .col table h3{
     font-size: 20px;
     margin-bottom: 5px;
-
 }
 
 .resumen .contenido-seccion .info .col table p{
     font-size: 14px;
-
 }
 
 .resumen .contenido-seccion .info .col table .descripcion{
     border-left: 1px solid rgb(18,112,198);
     padding-left: 20px;
-
+    vertical-align: top;
 }
+
+.resumen .contenido-seccion .info .col table .descripcion ul{
+    list-style: none;
+    margin-top: 8px;
+}
+
+.resumen .contenido-seccion .info .col table .descripcion li{
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 4px;
+    padding-left: 18px;
+    position: relative;
+}
+
+.resumen .contenido-seccion .info .col table .descripcion li::before{
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: rgb(18,112,198);
+}
+
+.resumen .contenido-seccion .info .col table .descripcion .intro-puesto{
+    margin-top: 6px;
+    line-height: 1.5;
+}
+
 
 /*CONTACTO*/
 
@@ -346,7 +362,6 @@ html{
     padding: 140px 0 100px 0;
     color: white;
     text-align: center;
-
 }
 
 .contacto .contenido-seccion{
@@ -358,95 +373,73 @@ html{
 .contacto .contenido-seccion h3{
     text-transform: uppercase;
     font-size: 30px;
-
 }
 
 .contacto .contenido-seccion .fila{
     display: flex;
-    justify-content: space-between;   
-
+    flex-wrap: wrap;
+    justify-content: space-around;
 }
 
 .contacto .contenido-seccion .fila .col{
     margin-top: 50px; 
-
 }
 
 .contacto .contenido-seccion .fila .col h2{
     color: rgb(18,112,198);   
-
 }
 
 /*RESPONSIVE*/
 @media screen and (max-width:800px){
-    .habilidades .contenido-seccion .fila{
-        display: block;
-
+    .inicio .contenido-seccion .info h1{
+        font-size: 2rem;
+        letter-spacing: 3px;
     }
+
+    .inicio .contenido-seccion .info h2{
+        font-size: 15px;
+        letter-spacing: 1px;
+    }
+
     .habilidades .contenido-seccion .fila .col{
         width: 100%;
-        text-align: center;
-        
     }
-
-    /*CSS EFECTO CONSOLA*/
 
     .sobremi .contenido-seccion .contenido-consola{
-        font-weight: normal;
-        font-size: 30px;
-        margin-top: 10px;
-        letter-spacing: 2px;
-        font-weight: bold;
-        
-    }   
-    
-    .sobremi .contenido-seccion .consola-bajo{
-        display:inline-block;
-        position:relative;
-        left:10px;
+        font-size: 28px;
     }
-
-    /*FIN CSS EFECTO CONSOLA*/
 
     .sobremi .contenido-seccion .fila{
         display: block;
-
     }
 
     .sobremi .contenido-seccion .fila .col{
         width: 80%;
         margin: auto;
         margin-top: 20px;
-
     }
 
     .resumen .contenido-seccion .info{
         display: block;
-
     }
 
     .resumen .contenido-seccion .info .col{
         width: 90%;
         margin: auto;
         margin-top: 10px;
-
     }
 
     .resumen .contenido-seccion .info .col .titulo{
         display: block;
         text-align: center;
-
     }
 
     .resumen .contenido-seccion .info .col table{
         margin-top: 10px;
         margin-bottom: 30px;
-
     }
 
     .contacto .contenido-seccion .fila{
         display: block;
-
     }
-
 }
